@@ -1,4 +1,3 @@
-Welcome to the webserv wiki!
 server {
 	# данный элемент просит Nginx прослушивать порт 80
     listen 443 ssl;
