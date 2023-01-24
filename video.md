@@ -9,3 +9,7 @@
 [Part 2: Binding a Socket](https://www.youtube.com/watch?v=pTIZ9YjE3Pw)  
 [Part 3: Listening Socket](https://www.youtube.com/watch?v=bEsRapsPAWI)  
 [Part 4: Simple Server Object](https://www.youtube.com/watch?v=N49UyTlUXp4)
+
+## 
+[HTTP сервер на чистом Си](https://www.youtube.com/watch?v=E-V7xFsa-jw)  
+[Простейшая пара "Клиент-Сервер" на сокетах (Windows, C++)](https://www.youtube.com/watch?v=JN37zgSsWws)
