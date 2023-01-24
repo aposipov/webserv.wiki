@@ -3,3 +3,6 @@
 [Урок 2](https://www.youtube.com/watch?v=OjU2HHT2kY0)  
 [Урок 3](https://www.youtube.com/watch?v=Zk1L8U6bt10)  
 [Урок 4](https://www.youtube.com/watch?v=fS5K-x6w9zA)
+
+## C++ Web Server from Scratch
+[Part 1: Creating a Socket Object](https://www.youtube.com/watch?v=YwHErWJIh6Y)
