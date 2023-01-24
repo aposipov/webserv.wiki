@@ -5,4 +5,7 @@
 [Урок 4](https://www.youtube.com/watch?v=fS5K-x6w9zA)
 
 ## C++ Web Server from Scratch
-[Part 1: Creating a Socket Object](https://www.youtube.com/watch?v=YwHErWJIh6Y)
+[Part 1: Creating a Socket Object](https://www.youtube.com/watch?v=YwHErWJIh6Y)  
+[Part 2: Binding a Socket](https://www.youtube.com/watch?v=pTIZ9YjE3Pw)  
+[Part 3: Listening Socket](https://www.youtube.com/watch?v=bEsRapsPAWI)  
+[Part 4: Simple Server Object](https://www.youtube.com/watch?v=N49UyTlUXp4)
