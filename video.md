@@ -10,6 +10,9 @@
 [Part 3: Listening Socket](https://www.youtube.com/watch?v=bEsRapsPAWI)  
 [Part 4: Simple Server Object](https://www.youtube.com/watch?v=N49UyTlUXp4)
 
+## Building a Web Server in C++
+[Building a Web Server in C++ [VS 2017] Part 1](https://www.youtube.com/watch?v=Kc1kwm1WyVM)  
+[Building a Web Server in C++ [VS 2017] Part 2](https://www.youtube.com/watch?v=YqEqjODUkWY)
 ## 
 [HTTP сервер на чистом Си](https://www.youtube.com/watch?v=E-V7xFsa-jw)  
 [Простейшая пара "Клиент-Сервер" на сокетах (Windows, C++)](https://www.youtube.com/watch?v=JN37zgSsWws)
