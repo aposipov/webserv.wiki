@@ -12,7 +12,7 @@
 [Building a Web Server in C++ [VS 2017] Part 1](https://www.youtube.com/watch?v=Kc1kwm1WyVM)  
 [Building a Web Server in C++ [VS 2017] Part 2](https://www.youtube.com/watch?v=YqEqjODUkWY)
 ## HTTPS Сервер за час!
-[HTTPS Сервер за час! Часть 1. Уроки С++](https://www.youtube.com/watch?v=A4y97MTqO6c)
+[HTTPS Сервер за час! Часть 1. Уроки С++](https://www.youtube.com/watch?v=A4y97MTqO6c)  
 [HTTPS Сервер за час! Часть 2. Уроки С++](https://www.youtube.com/watch?v=zsyXZLJQ_Dg)
 ## 
 [HTTP сервер на чистом Си](https://www.youtube.com/watch?v=E-V7xFsa-jw)  
