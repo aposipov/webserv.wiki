@@ -5,7 +5,7 @@ Welcome to the webserv wiki!
 [Network Programming PlayList](https://www.youtube.com/playlist?list=PL9IEJIKnBJjH_zM5LnovnoaKlXML5qh17)  
 [2 курс, 4 семестр, лекция 4. TCP сервер. Примеры select, poll, fork.](https://www.youtube.com/watch?v=HezLPzr75gE)
 ## for read
-https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf
+https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf  
 [RFC2616](https://www.rfc-editor.org/rfc/rfc2616.html)
 ## 42 video
 [lection jkassand](https://www.youtube.com/watch?v=B_uB7oTHUh8)  
