@@ -9,7 +9,7 @@ Welcome to the webserv wiki!
 [2 курс, 4 семестр, лекция 4. TCP сервер. Примеры select, poll, fork.](https://www.youtube.com/watch?v=HezLPzr75gE)
 ## for read
 https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf  
-[RFC2616](https://www.rfc-editor.org/rfc/rfc2616.html)
+[RFC2616](https://www.rfc-editor.org/rfc/rfc2616.html)  
 [RFC2068 RUS](http://www.lib.ru/WEBMASTER/rfc2068/)
 ## 42 video
 [lection jkassand](https://www.youtube.com/watch?v=B_uB7oTHUh8)  
