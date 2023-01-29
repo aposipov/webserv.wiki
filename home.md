@@ -10,7 +10,7 @@ Welcome to the webserv wiki!
 ## for read
 https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf  
 [RFC2616 HTTP](https://www.rfc-editor.org/rfc/rfc2616.html)  
-[RFC2068  HTTP old RUS](http://www.lib.ru/WEBMASTER/rfc2068/)
+[RFC2068  HTTP old RUS](http://www.lib.ru/WEBMASTER/rfc2068/)  
 [RFC 3875 CGI](https://www.rfc-editor.org/rfc/rfc3875.html)
 ## 42 video
 [lection jkassand](https://www.youtube.com/watch?v=B_uB7oTHUh8)  
