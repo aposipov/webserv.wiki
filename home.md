@@ -16,7 +16,9 @@ https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf
 [Жизненный цикл HTTP-запроса [HTTP Basics #1]](https://www.youtube.com/watch?v=8ZKlOD4fRT0)  
 [Структура HTTP-запроса и ответа [HTTP Basics #2]](https://www.youtube.com/watch?v=WBYhURKtfSc)  
 [HTTP за 36 минут. Методы, статус-коды, заголовки, редиректы, SSL](https://www.youtube.com/watch?v=PpdQQjPS0MA&list=WL&index=22)  
-[HTTP. Методы, статус-коды, заголовки, редиректы, SSL](https://flagstudio.ru/blog/http-metody-status-cody-zagolovky)  
+[HTTP. Методы, статус-коды, заголовки, редиректы, SSL](https://flagstudio.ru/blog/http-metody-status-cody-zagolovky)
+## CGI
+[CGI](https://lectureswww.readthedocs.io/5.web.server/cgi.html)  
 ## 42 video
 [lection jkassand](https://www.youtube.com/watch?v=B_uB7oTHUh8)  
 [lection edebi](https://www.youtube.com/watch?v=86sxYbUkJGk&t=2766s)  
