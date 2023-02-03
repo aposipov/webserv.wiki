@@ -19,6 +19,9 @@ https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf
 [HTTP. Методы, статус-коды, заголовки, редиректы, SSL](https://flagstudio.ru/blog/http-metody-status-cody-zagolovky)
 ## CGI
 [CGI](https://lectureswww.readthedocs.io/5.web.server/cgi.html)  
+## Nginx
+[Работа сервера Nginx и алгоритмов выбора блока расположения](https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms-ru)
+[Как nginx обрабатывает запрос](https://runebook.dev/ru/docs/nginx/http/request_processing)
 ## 42 video
 [lection jkassand](https://www.youtube.com/watch?v=B_uB7oTHUh8)  
 [lection edebi](https://www.youtube.com/watch?v=86sxYbUkJGk&t=2766s)  
