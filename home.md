@@ -12,6 +12,11 @@ https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf
 [RFC 2616 HTTP](https://www.rfc-editor.org/rfc/rfc2616.html)  
 [RFC 2068  HTTP old RUS](http://www.lib.ru/WEBMASTER/rfc2068/)  
 [RFC 3875 CGI](https://www.rfc-editor.org/rfc/rfc3875.html)
+## HTTP
+[Жизненный цикл HTTP-запроса [HTTP Basics #1]](https://www.youtube.com/watch?v=8ZKlOD4fRT0)  
+[Структура HTTP-запроса и ответа [HTTP Basics #2]](https://www.youtube.com/watch?v=WBYhURKtfSc)  
+[HTTP за 36 минут. Методы, статус-коды, заголовки, редиректы, SSL](https://www.youtube.com/watch?v=PpdQQjPS0MA&list=WL&index=22)  
+[HTTP. Методы, статус-коды, заголовки, редиректы, SSL](https://flagstudio.ru/blog/http-metody-status-cody-zagolovky)  
 ## 42 video
 [lection jkassand](https://www.youtube.com/watch?v=B_uB7oTHUh8)  
 [lection edebi](https://www.youtube.com/watch?v=86sxYbUkJGk&t=2766s)  
