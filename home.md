@@ -17,6 +17,9 @@ https://beej.us/guide/bgnet/translations/bgnet_A4_rus.pdf
 [Структура HTTP-запроса и ответа [HTTP Basics #2]](https://www.youtube.com/watch?v=WBYhURKtfSc)  
 [HTTP за 36 минут. Методы, статус-коды, заголовки, редиректы, SSL](https://www.youtube.com/watch?v=PpdQQjPS0MA&list=WL&index=22)  
 [HTTP. Методы, статус-коды, заголовки, редиректы, SSL](https://flagstudio.ru/blog/http-metody-status-cody-zagolovky)
+## URI
+[URI, URL, URN. Что это, чем отличаются](https://www.youtube.com/watch?v=7PCzX9Iq8_8)  
+[URI, URL, URN, HTTP и HTTPS](https://www.youtube.com/watch?v=_xeOTni3o_U)  
 ## CGI
 [CGI](https://lectureswww.readthedocs.io/5.web.server/cgi.html)  
 ## Nginx
