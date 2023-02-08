@@ -16,5 +16,5 @@
 [HTTPS Сервер за час! Часть 2. Уроки С++](https://www.youtube.com/watch?v=zsyXZLJQ_Dg)
 ## 
 [HTTP сервер на чистом Си](https://www.youtube.com/watch?v=E-V7xFsa-jw)  
-[Простейшая пара "Клиент-Сервер" на сокетах (Windows, C++)](https://www.youtube.com/watch?v=JN37zgSsWws)
+[Простейшая пара "Клиент-Сервер" на сокетах (Windows, C++)](https://www.youtube.com/watch?v=JN37zgSsWws)  
 [co650 advanced programming](https://www.youtube.com/watch?v=cg08V-cj3Zw&list=PL9HfA4ZKbzimKyvquT1MZ2x9d6UHjFNFA)
