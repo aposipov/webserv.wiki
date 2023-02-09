@@ -79,7 +79,10 @@ char __ss_pad2[SS_PAD2SIZE];
 то если у вас есть struct in_addr и вы хотите напечатать её в представлении цифр-и-точек? (Или struct in6_addr, которая нужна в, ух, “шестнадцатирично-с-двоеточием” представлении.) В этом случае вам нужно
 воспользоваться функцией inet_ntop() (“ntop” означает “network to presentation” или
 можете называть “network to printable”  
-`inet_ntop(AF_INET, &(sa.sin_addr), ip4, INET_ADDRSTRLEN);`
+`inet_ntop(AF_INET, &(sa.sin_addr), ip4, INET_ADDRSTRLEN);`  
+(Быстрое примечание: старый способ использования функций inet_addr() и
+inet_aton() устарел и не работает с IPv6.)  
+
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
