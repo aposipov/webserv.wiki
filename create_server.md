@@ -1,4 +1,4 @@
-## 
+## types
 **Big-Endian** число, сохраняемое сначала старшими цифрами  
 **Little-Endian** отлично от предыдущего  
 **Big-Endian** также называется Порядком Байтов Сети ( Network Byte Order) потому что такой порядок
@@ -12,7 +12,9 @@
 **htons()** host to network short  
 **htonl()** host to network long  
 **ntohs()** network to host short  
-**ntohl()** network to host long  
+**ntohl()** network to host long 
+## structure
+ 
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
