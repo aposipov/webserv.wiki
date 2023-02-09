@@ -75,7 +75,11 @@ char __ss_pad2[SS_PAD2SIZE];
 ```
 **inet_pton()**, преобразует IP адрес в записи “цифры-точки” в структуру struct in_addr либо struct in6_addr в зависимости от указанных AF_INET или AF_INET6. (“pton” означает “presentation to network” или можете
 называть “printable to network”, если так проще запомнить.  
-`inet_pton(AF_INET, “192.0.2.1”, &(sa.sin_addr));`
+`inet_pton(AF_INET, “192.0.2.1”, &(sa.sin_addr));`  
+то если у вас есть struct in_addr и вы хотите напечатать её в представлении цифр-и-точек? (Или struct in6_addr, которая нужна в, ух, “шестнадцатирично-с-двоеточием” представлении.) В этом случае вам нужно
+воспользоваться функцией inet_ntop() (“ntop” означает “network to presentation” или
+можете называть “network to printable”  
+`inet_ntop(AF_INET, &(sa.sin_addr), ip4, INET_ADDRSTRLEN);`
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
