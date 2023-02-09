@@ -178,3 +178,52 @@ int listen(int sockfd, int backlog);
 sockfd это обычный файловый дескриптор сокета из системного вызова socket().
 backlog это число разрешённых входных подключений во входной очереди.
 ## accept()
+```
+#include <sys/types.h>
+#include <sys/socket.h>
+
+int accept(int sockfd, struct sockaddr *addr, socklen_t *addrlen);
+```
+sockfd это дескриптор слушающего сокета. Достаточно просто.
+addr обычно будет указателем на локальную структуру sockaddr_storage. Сюда
+приходит информация о входящих подключениях (с её помощью вы можете определить
+какой хост вызывает вас и с какого порта).
+addrlen is это локальная целая переменная, которая должна содержать размер
+struct sockaddr_storage до того как её адрес будет переданaccept(). accept()
+больше, чем указано, байтов в addr не запишет. Если запишет меньше указанного, то
+изменит значение addrlen.
+```
+#include <string.h>
+#include <sys/types.h>
+#include <sys/socket.h>
+#include <netinet/in.h>
+
+#define MYPORT "3490" // номер моего порта для подключения пользователей
+#define BACKLOG 10 // размер очереди ожидающих подключений
+
+int main(void)
+{
+struct sockaddr_storage their_addr;
+socklen_t addr_size;
+struct addrinfo hints, *res;
+int sockfd, new_fd;
+
+// !! не забудьте проверить ошибки для этих вызовов !!
+// сначала заполнить адресные структуры с помощью getaddrinfo():
+
+memset(&hints, 0, sizeof hints);
+hints.ai_family = AF_UNSPEC; // использовать либо IPv4 либо IPv6
+hints.ai_socktype = SOCK_STREAM;
+hints.ai_flags = AI_PASSIVE; // заполнить мой IP для меня
+getaddrinfo(NULL, MYPORT, &hints, &res);
+
+// создать сокет, связать и слушать:
+sockfd = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
+bind(sockfd, res->ai_addr, res->ai_addrlen);
+listen(sockfd, BACKLOG);
+
+// принять входящие подключения:
+addr_size = sizeof their_addr;
+new_fd = accept(sockfd, (struct sockaddr *)&their_addr, &addr_size);
+// связываемся по дескриптору сокета new_fd!
+```
