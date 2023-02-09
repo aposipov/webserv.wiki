@@ -100,7 +100,7 @@ struct addrinfo **res);
 int socket(int domain, int type, int protocol);
 ```
 `int server_fd = socket(domain, type, protocol)`
-- **domain or AF** AF_INET, AF_INET6, AF_UNIX
+- **domain or PF** PF_INET, PF_INET6, PF_UNIX
 - **type** SOCK_STREAM (TCP Transmission Control Protocol” ), SOCK_DGRAM(UDP User Datagram Protocol), SOCK_RAW
 - **protocol** 0  
   
