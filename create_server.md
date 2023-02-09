@@ -171,4 +171,10 @@ sockfd = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
 // связать с портом, полученным из getaddrinfo():
 bind(sockfd, res->ai_addr, res->ai_addrlen);
 ```
-## connect()
+## listen()
+```
+int listen(int sockfd, int backlog);
+```
+sockfd это обычный файловый дескриптор сокета из системного вызова socket().
+backlog это число разрешённых входных подключений во входной очереди.
+## accept()
