@@ -40,6 +40,14 @@ sa_data содержит адрес назначения и номер порт�
 struct sockaddr_in (“in” это “Internet”) для использования с IPv4.
 И что важно, указатель на структуру sockaddr_in может быть приведен к указателю
 на структуру sockaddr и наоборот.
+```
+struct sockaddr_in {
+short int sin_family; // Семейство адресов, AF_INET
+unsigned short int sin_port; // Номер порта
+struct in_addr sin_addr; // Интернет адрес
+unsigned char sin_zero[8]; // Размер как у struct sockaddr
+};
+```
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
