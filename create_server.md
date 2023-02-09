@@ -92,7 +92,15 @@ const char *service,               // например, "http" или номер
 const struct addrinfo *hints,
 struct addrinfo **res);
 ```
-## socket creation
+Вы передаёте этой функции три входных параметра и она возвращает указатель на
+связанный список результатов, res.
+Параметр node это имя или IP адрес хоста, к которому надо подключиться.
+Следующий параметр service может быть номером порта, вроде “80”, или именем
+отдельной службы (приведены в The IANA Port List или файле /etc/services вашей18
+Unix машины) как “http”, “ftp”, “telnet”, “smtp” или любой другой.
+Наконец, параметр hints указывает на struct addrinfo, которую вы уже
+заполнили нужной информацией.
+## socket()
 ```
 #include <sys/types.h>
 #include <sys/socket.h>
@@ -134,3 +142,5 @@ getaddrinfo("www.example.com", "http", &hints, &res);
 // [Примеры смотри в разделе Клиент-Сервер.]
 s = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
 ```
+## bind()
+
