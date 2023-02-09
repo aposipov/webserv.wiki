@@ -73,8 +73,8 @@ int64_t __ss_align;
 char __ss_pad2[SS_PAD2SIZE];
 };
 ```
-inet_pton(), преобразует IP адрес в записи “цифры-точки” в структуру struct in_addr либо struct in6_addr в зависимости от указанных AF_INET или AF_INET6. (“pton” означает “presentation to network” или можете
-называть “printable to network”, если так проще запомнить.
+**inet_pton()**, преобразует IP адрес в записи “цифры-точки” в структуру struct in_addr либо struct in6_addr в зависимости от указанных AF_INET или AF_INET6. (“pton” означает “presentation to network” или можете
+называть “printable to network”, если так проще запомнить.  
 `inet_pton(AF_INET, “192.0.2.1”, &(sa.sin_addr));`
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
