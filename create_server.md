@@ -171,3 +171,4 @@ sockfd = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
 // связать с портом, полученным из getaddrinfo():
 bind(sockfd, res->ai_addr, res->ai_addrlen);
 ```
+## connect()
