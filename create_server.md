@@ -1,5 +1,10 @@
 ## 
-
+Big-Endian число, сохраняемое сначала старшими цифрами  
+Little-Endian отлично от предыдущего  
+htons() host to network short  
+htonl() host to network long  
+ntohs() network to host short  
+ntohl() network to host long  
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
