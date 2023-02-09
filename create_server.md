@@ -1,6 +1,8 @@
 ## 
 **Big-Endian** число, сохраняемое сначала старшими цифрами  
 **Little-Endian** отлично от предыдущего  
+**Big-Endian** также называется Порядком Байтов Сети ( Network Byte Order) потому что такой порядок
+используется сетью. Ваш компьютер хранит числа в Порядке Байтов Хоста ( Host Byte Order).
 **htons()** host to network short  
 **htonl()** host to network long  
 **ntohs()** network to host short  
