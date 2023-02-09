@@ -82,7 +82,16 @@ char __ss_pad2[SS_PAD2SIZE];
 `inet_ntop(AF_INET, &(sa.sin_addr), ip4, INET_ADDRSTRLEN);`  
 (Быстрое примечание: старый способ использования функций inet_addr() и
 inet_aton() устарел и не работает с IPv6.)  
-
+## getaddrinfo()
+```
+#include <sys/types.h>
+#include <sys/socket.h>
+#include <netdb.h>
+int getaddrinfo(const char *node,  // например, "www.example.com" или IP
+const char *service,               // например, "http" или номер порта
+const struct addrinfo *hints,
+struct addrinfo **res);
+```
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
