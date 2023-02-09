@@ -59,6 +59,20 @@ struct in_addr {
 uint32_t s_addr; // это 32-битный int (4 байта)
 };
 ```
+И последнее, но не совсем, есть ещё одна простая структура struct
+sockaddr_storage, созданная достаточно большой, чтобы содержать обе IPv4 и IPv6
+структуры. Судя по некоторым вызовам вы не знаете наперёд каким адресом загружать
+вашу структуру sockaddr: IPv4 или IPv6. Так передайте эту параллельную структуру,
+подобную struct sockaddr, только больше, и приведите к нужному типу:
+```
+struct sockaddr_storage{
+sa_family_t ss_family; // семейство адресов
+// это выравнивание длины, зависит от реализации, проигнорируйте
+char __ss_pad1[SS_PAD1SIZE];
+int64_t __ss_align;
+char __ss_pad2[SS_PAD2SIZE];
+};
+```
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
