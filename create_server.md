@@ -120,5 +120,17 @@ PF_INET или PF_INET6, type это SOCK_STREAM или SOCK_DGRAM и protocol �
 “PF_INET”). Этого не случилось. И жили они долго и счастливо. Конец. Так что
 правильней всего использовать AF_INET в вашей struct sockaddr_in и PF_INET в
 вашем вызове socket())
-`server_fd = socket(AF_INET, SOCK_STREAM, 0) < 0`
-if socket() < 0 error
+`server_fd = socket(AF_INET, SOCK_STREAM, 0) < 0`  
+if socket() < 0 error  
+```
+int s;
+struct addrinfo hints, *res;
+// поиск
+// [полагаем, что структура “hints" уже заполнена]
+getaddrinfo("www.example.com", "http", &hints, &res);
+// [нужно проверить выход getaddrinfo() на ошибки и просмотреть
+// связанный список "res" на действительный элемент, не полагаясь
+// на то, что это первый (как во многих других примерах.)]
+// [Примеры смотри в разделе Клиент-Сервер.]
+s = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
+```
