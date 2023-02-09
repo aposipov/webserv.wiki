@@ -32,6 +32,14 @@ unsigned short sa_family; // семейство адресов, AF_xxx
 char sa_data[14];         // 14 байт адреса протокола
 };
 ```
+sa_family может быть разнообразной, но будет либо AF_INET (IPv4) или AF_INET6
+для всего, что мы делаем в этом документе.
+sa_data содержит адрес назначения и номер порта для сокета. Это весьма громоздко,
+но ведь вы не хотите утомительно упаковывать адрес в sa_data вручную.
+Для работы со структурой sockaddr программисты создают параллельную структуру
+struct sockaddr_in (“in” это “Internet”) для использования с IPv4.
+И что важно, указатель на структуру sockaddr_in может быть приведен к указателю
+на структуру sockaddr и наоборот.
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
