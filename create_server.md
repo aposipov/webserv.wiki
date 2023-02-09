@@ -93,10 +93,32 @@ const struct addrinfo *hints,
 struct addrinfo **res);
 ```
 ## socket creation
+```
+#include <sys/types.h>
+#include <sys/socket.h>
+
+int socket(int domain, int type, int protocol);
+```
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
 - **type** SOCK_STREAM (TCP Transmission Control Protocol” ), SOCK_DGRAM(UDP User Datagram Protocol), SOCK_RAW
 - **protocol** 0  
   
+Что это за аргументы? Они позволяют указать какой тип сокета вам нужен (IPv4 или
+IPv6, потоковый или дейтаграммный и TCP или UDP). Люди обычно жёстко
+устанавливают эти значения и вы можете поступить абсолютно так же. ( domain ставится
+PF_INET или PF_INET6, type это SOCK_STREAM или SOCK_DGRAM и protocol может
+быть установлен в 0 для выбора правильного протокола для заданного типа. Или вы
+можете вызвать getprotobyname() и выбрать нужный протокол, “tcp” or “udp”).
+(PF_INET это близкий родственник AF_INET , который вы используете при
+инициализации поля sin_family в вашей структуре sockaddr_in. Они настолько
+близкие родственники, что имеют одинаковое значение и многие программисты при
+вызове передают socket() в первом аргументеAF_INET вместо PF_INET. Теперь
+возьмите молока и печенья, поскольку настало время сказания. Однажды, давным-давно,
+людям представилось, что может быть семейство адресов (“ AF” в “ AF_INET”) сможет
+поддерживать несколько протоколов, определяемых их семейством протоколов (“ PF” в
+“PF_INET”). Этого не случилось. И жили они долго и счастливо. Конец. Так что
+правильней всего использовать AF_INET в вашей struct sockaddr_in и PF_INET в
+вашем вызове socket())
 `server_fd = socket(AF_INET, SOCK_STREAM, 0) < 0`
 if socket() < 0 error
