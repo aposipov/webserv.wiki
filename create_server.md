@@ -155,14 +155,19 @@ my_addr это указатель на struct sockaddr, которая соде�
 ```
 struct addrinfo hints, *res;
 int sockfd;
+
 // сначала заполнить адресные структуры с помощью getaddrinfo():
+
 memset(&hints, 0, sizeof hints);
 hints.ai_family = AF_UNSPEC; // использовать либо IPv4 либо IPv6
 hints.ai_socktype = SOCK_STREAM;
 hints.ai_flags = AI_PASSIVE; // заполнить мой IP для меня
+
 getaddrinfo(NULL, "3490", &hints, &res);
+
 // создать сокет:
 sockfd = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
+
 // связать с портом, полученным из getaddrinfo():
 bind(sockfd, res->ai_addr, res->ai_addrlen);
 ```
