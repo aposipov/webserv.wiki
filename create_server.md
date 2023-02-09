@@ -143,4 +143,26 @@ getaddrinfo("www.example.com", "http", &hints, &res);
 s = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
 ```
 ## bind()
+```
+#include <sys/types.h>
+#include <sys/socket.h>
 
+int bind(int sockfd, struct sockaddr *my_addr, int addrlen);
+```
+sockfd это файловый дескриптор сокета, возвращенный socket()-ом.
+my_addr это указатель на struct sockaddr, которая содержит информацию о
+вашем адресе, а именно, порт и IP address. addrlen длина этого адреса в байтах.
+```
+struct addrinfo hints, *res;
+int sockfd;
+// сначала заполнить адресные структуры с помощью getaddrinfo():
+memset(&hints, 0, sizeof hints);
+hints.ai_family = AF_UNSPEC; // использовать либо IPv4 либо IPv6
+hints.ai_socktype = SOCK_STREAM;
+hints.ai_flags = AI_PASSIVE; // заполнить мой IP для меня
+getaddrinfo(NULL, "3490", &hints, &res);
+// создать сокет:
+sockfd = socket(res->ai_family, res->ai_socktype, res->ai_protocol);
+// связать с портом, полученным из getaddrinfo():
+bind(sockfd, res->ai_addr, res->ai_addrlen);
+```
