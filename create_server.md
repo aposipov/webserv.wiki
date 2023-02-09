@@ -14,7 +14,7 @@
 **ntohs()** network to host short  
 **ntohl()** network to host long 
 ## structure
-`struct addrinfo {
+```struct addrinfo {
 int ai_flags; // AI_PASSIVE, AI_CANONNAME, т.д.
 int ai_family; // AF_INET, AF_INET6, AF_UNSPEC
 int ai_socktype; // SOCK_STREAM, SOCK_DGRAM
@@ -23,7 +23,7 @@ size_t ai_addrlen; // размер ai_addr в байтах
 struct sockaddr *ai_addr; // struct sockaddr_in или _in6
 char *ai_canonname; // полное каноническое имя хоста
 struct addrinfo *ai_next; // связанный список, следующий
-};`
+};```
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
