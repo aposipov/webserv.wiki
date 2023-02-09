@@ -227,3 +227,22 @@ addr_size = sizeof their_addr;
 new_fd = accept(sockfd, (struct sockaddr *)&their_addr, &addr_size);
 // связываемся по дескриптору сокета new_fd!
 ```
+## send()
+```
+int send(int sockfd, const void *msg, int len, int flags);
+```
+sockfd это дескриптор сокета, куда вы хотите отправить данные (возможно он был
+возвращён socket() или получен accept().)
+msg это указатель на посылаемые данные.
+len это длина этих данных в байтах.
+flags просто установите в 0 . (См. man страницу вызова send(), там есть
+информация относительно flags.)
+```
+char *msg = "Beej was here!";
+int len, bytes_sent;
+...
+len = strlen(msg);
+bytes_sent = send(sockfd, msg, len, 0);
+```
+
+## recv()
