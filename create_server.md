@@ -48,6 +48,17 @@ struct in_addr sin_addr; // Интернет адрес
 unsigned char sin_zero[8]; // Размер как у struct sockaddr
 };
 ```
+Эта структура позволяет обращаться элементам адреса сокета. Обратите внимание, что
+sin_zero , который включён для расширения длины структуры до длины sockaddr,
+должен быть обнулён функцией memset(). Также заметьте, что sin_family
+соответствует sa_family структуры sockaddr и должен быть установлен в “AF_INET”.
+Напоследок, должен быть в Порядке Байтов Сети (используйте htons()!)
+```
+// Интернет адрес (исторически обоснованная структура)
+struct in_addr {
+uint32_t s_addr; // это 32-битный int (4 байта)
+};
+```
 ## socket creation
 `int server_fd = socket(domain, type, protocol)`
 - **domain or AF** AF_INET, AF_INET6, AF_UNIX
